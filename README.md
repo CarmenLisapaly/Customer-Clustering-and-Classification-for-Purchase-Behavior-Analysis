@@ -76,10 +76,11 @@ F1-Score)
 
 ## 📊 Results
 
-- Transformed approximately **9 million transaction records** into a customer-level analytical dataset.
-- Improved the **Silhouette Score** from **0.55** to **0.90** using PCA.
-- Identified **8 distinct customer segments** through K-Means clustering.
-- Achieved **100% classification accuracy** on the test set using the **Random Forest** model.
+- Transformed approximately **9 million** sales transaction records into a customer-level analytical dataset.
+- Improved the **Silhouette Score** from **0.55 to 0.90** using PCA before K-Means clustering.
+- Identified **8 distinct customer segments** based on purchasing behavior.
+- Achieved **100% classification accuracy** on the project test set using the Random Forest classifier.
+- Received a **5-Star (Advanced)** evaluation from Dicoding for implementing clustering and classification models.
 
 ---
 
