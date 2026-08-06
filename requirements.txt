@@ -1,1 +1,15 @@
+pandas
+numpy
 
+matplotlib
+seaborn
+
+scikit-learn
+
+yellowbrick
+
+scipy
+
+joblib
+
+openpyxl
